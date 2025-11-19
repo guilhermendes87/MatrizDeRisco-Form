@@ -1,0 +1,5 @@
+{
+  "name": "Matriz de Risco",
+  "description": "Um WebApp para receber dados via formulário, armazenar futuramente no banco de dados e realizar cálculo automático de Matriz de Risco.",
+  "requestFramePermissions": []
+}
